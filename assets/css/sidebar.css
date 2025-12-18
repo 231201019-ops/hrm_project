@@ -1,0 +1,39 @@
+body {
+    display: flex;
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 200px;      /* керектүү туурасын коюңуз */
+    background: #f8f9fa;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Main content */
+.main {
+    flex-grow: 1;      /* калган бардык орунду ээлейт */
+    padding: 20px;
+    overflow-x: auto;  /* таблица чоң болсо, горизонталдуу скролл пайда болот */
+}
+
+/* Таблица */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th, .table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+    font-size: 14px;
+    white-space: nowrap; /* тексттерди орап чыгарбоо */
+}
+
+.table-responsive {
+    overflow-x: auto;
+}

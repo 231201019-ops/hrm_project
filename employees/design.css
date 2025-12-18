@@ -1,0 +1,15 @@
+/* Simple employee page styles */
+:root{--bg:#fbfdff;--card:#ffffff;--accent:#0f766e;--muted:#6b7280}
+body{font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;background:var(--bg);color:#0f172a;margin:0;padding:0}
+.container{max-width:1100px;margin:28px auto;padding:20px}
+.header-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.h-title{font-size:22px;font-weight:600;color:var(--accent)}
+.card{background:var(--card);border-radius:8px;box-shadow:0 1px 4px rgba(2,6,23,0.06);padding:18px}
+.table{width:100%;border-collapse:collapse}
+.table th{background:#f8fafc;text-align:left;padding:10px;font-size:13px;color:var(--muted)}
+.table td{padding:10px;border-top:1px solid #eef2f7;font-size:14px}
+.btn{display:inline-block;padding:8px 12px;border-radius:6px;background:var(--accent);color:#fff;text-decoration:none}
+.btn-muted{background:#e6fffb;color:#044c46}
+.form-row{display:flex;gap:10px;flex-wrap:wrap}
+.input, .select{padding:8px;border:1px solid #eef2f5;border-radius:6px}
+@media (max-width:720px){.header-row{flex-direction:column;align-items:flex-start}.form-row{flex-direction:column}}

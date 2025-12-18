@@ -1,0 +1,78 @@
+/* Горизонтал scrollable панел */
+.dashboard-panel {
+    display: flex;
+    overflow-x: auto;
+    gap: 1rem;
+    padding: 10px 0;
+    scroll-behavior: smooth;
+}
+
+.dashboard-panel::-webkit-scrollbar {
+    height: 8px;
+}
+
+.dashboard-panel::-webkit-scrollbar-thumb {
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 4px;
+}
+
+.dashboard-panel::-webkit-scrollbar-track {
+    background-color: rgba(0,0,0,0.05);
+}
+
+/* Карточкалар */
+.dashboard-card {
+    min-width: 180px;
+    flex: 0 0 auto;
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    color: #fff;
+    font-weight: 600;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
+
+/* Ар түрдүү фон түстөр */
+.dashboard-card.bg-vip { background-color: #6f42c1; }        /* Бардык VIP */
+.dashboard-card.bg-add { background-color: #20c997; }        /* Жаңы VIP */
+.dashboard-card.bg-logout { background-color: #dc3545; }     /* Чыгуу */
+
+/* Статистика карточкалары */
+.stats-card {
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stats-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.12);
+}
+
+/* Таблица стили */
+.table th, .table td {
+    vertical-align: middle;
+}
+
+/* Кнопкалар */
+.dashboard-card .btn-sm {
+    font-size: 0.8rem;
+    padding: 4px 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .dashboard-panel { gap: 0.5rem; padding: 5px 0; }
+    .dashboard-card { min-width: 140px; padding: 15px; }
+    .stats-card { padding: 15px; }
+}

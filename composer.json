@@ -1,0 +1,16 @@
+{
+    "name": "apiza/hrm_project",
+    "type": "yes",
+    "autoload": {
+        "psr-4": {
+            "Apiza\\HrmProject\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "apiza",
+            "email": "2312.01019@manas.edu.kg"
+        }
+    ],
+    "require": {}
+}

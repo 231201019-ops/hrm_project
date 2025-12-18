@@ -1,0 +1,101 @@
+/* ------------------------------------ */
+/* Dashboard горизонтал scrollable панел */
+/* ------------------------------------ */
+.dashboard-panel {
+    display: flex;
+    overflow-x: auto;
+    gap: 1rem;
+    padding: 10px 0;
+    scroll-behavior: smooth;
+}
+
+.dashboard-panel::-webkit-scrollbar {
+    height: 8px;
+}
+
+.dashboard-panel::-webkit-scrollbar-thumb {
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 4px;
+}
+
+.dashboard-panel::-webkit-scrollbar-track {
+    background-color: rgba(0,0,0,0.05);
+}
+
+/* ------------------------------------ */
+/* Карточкалар жалпы стиль */
+/* ------------------------------------ */
+.dashboard-card {
+    min-width: 180px;
+    flex: 0 0 auto;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* ------------------------------------ */
+/* Статистика карточкалары */
+/* ------------------------------------ */
+.stats-card {
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: default;
+}
+
+.stats-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.12);
+}
+
+/* ------------------------------------ */
+/* Карточкадагы кнопкалар */
+.dashboard-card .btn-sm {
+    font-size: 0.8rem;
+    padding: 4px 8px;
+}
+
+/* ------------------------------------ */
+/* График картасы (canvas) */
+canvas {
+    max-width: 100%;
+}
+
+/* ------------------------------------ */
+/* Жалпы текст стиль */
+h3, h4, h5, h6 {
+    font-weight: 600;
+}
+
+p.display-6 {
+    font-size: 2rem;
+    margin: 0;
+    font-weight: 500;
+}
+
+/* ------------------------------------ */
+/* Responsive оптимизация */
+@media (max-width: 768px) {
+    .dashboard-panel {
+        gap: 0.5rem;
+        padding: 5px 0;
+    }
+
+    .dashboard-card {
+        min-width: 140px;
+        padding: 10px;
+    }
+
+    .stats-card {
+        padding: 10px;
+    }
+}

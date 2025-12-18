@@ -1,0 +1,9 @@
+/* Manager Salary modern styles */
+.ms-body{background:#f5f7fb}
+.ms-card{background:#fff;border:1px solid #e5e9f2;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.05)}
+.ms-table th, .ms-table td{vertical-align:middle}
+.ms-table th{background:#f0f3f8}
+.ms-footer{color:#6c757d}
+
+/* Utilities */
+.mt-24{margin-top:24px}

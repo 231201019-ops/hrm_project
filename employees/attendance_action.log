@@ -1,0 +1,141 @@
+2025-12-12T09:02:28+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-12T09:02:38+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-12T09:04:35+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-12T09:04:35+01:00 EMP_CREATED id=6 for user_id=17
+2025-12-12T09:04:35+01:00 Clock in succeeded for bindId=6
+2025-12-12T09:04:35+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-16T10:26:28+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T10:26:34+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T10:46:15+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":19,"username":"aku","fullname":"aku","role":"employee"}
+2025-12-16T10:46:15+01:00 Clock in succeeded for bindId=9
+2025-12-16T10:46:15+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-16T10:56:55+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-16T10:56:55+01:00 Clock in succeeded for bindId=8
+2025-12-16T10:56:55+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-16T12:32:41+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-16T12:33:47+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-16T12:33:47+01:00 Clock out (case1) succeeded for bindId=8
+2025-12-16T12:33:47+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:25:34+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":19,"username":"aku","fullname":"aku","role":"employee"}
+2025-12-16T13:25:34+01:00 Clock out (case1) succeeded for bindId=9
+2025-12-16T13:25:34+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:05+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:05+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:05+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:07+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:07+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:07+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:08+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:08+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:08+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:12+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:12+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:12+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:13+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:13+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:13+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:14+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:14+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:14+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:14+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:14+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:14+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:14+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:14+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:14+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:15+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:15+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:15+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:16+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:16+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:16+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:17+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:17+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:17+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:17+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:17+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:17+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:18+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:18+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:18+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:27+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:27+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:27+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:30:34+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:30:34+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:30:34+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:31:11+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-16T13:31:11+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-16T13:31:11+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-16T13:35:49+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":7,"username":"erke","fullname":"Erkayim","role":"employee"}
+2025-12-16T13:35:49+01:00 Clock in succeeded for bindId=1
+2025-12-16T13:35:49+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-16T13:39:11+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":8,"username":"adi","fullname":"adinai","role":"employee"}
+2025-12-16T13:39:11+01:00 Clock in succeeded for bindId=2
+2025-12-16T13:39:11+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-16T13:45:22+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":9,"username":"bema","fullname":"bema","role":"employee"}
+2025-12-16T13:45:22+01:00 Clock in succeeded for bindId=3
+2025-12-16T13:45:22+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-16T13:49:38+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":10,"username":"aika","fullname":"aika","role":"employee"}
+2025-12-16T13:49:38+01:00 Clock in succeeded for bindId=4
+2025-12-16T13:49:38+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-16T13:54:37+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":11,"username":"meka","fullname":"meka","role":"employee"}
+2025-12-16T13:54:37+01:00 Clock in succeeded for bindId=5
+2025-12-16T13:54:37+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T03:25:04+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-17T03:25:04+01:00 Clock in succeeded for bindId=6
+2025-12-17T03:25:04+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T03:26:02+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-17T03:26:02+01:00 Clock in succeeded for bindId=6
+2025-12-17T03:26:02+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T03:29:58+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T03:29:58+01:00 Clock in succeeded for bindId=8
+2025-12-17T03:29:58+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T03:33:52+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T03:33:52+01:00 Clock in succeeded for bindId=8
+2025-12-17T03:33:52+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T03:34:02+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T03:34:02+01:00 Clock out (case1) succeeded for bindId=8
+2025-12-17T03:34:02+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-17T04:25:17+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T04:25:17+01:00 Clock in succeeded for bindId=8
+2025-12-17T04:25:17+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T04:35:19+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T04:35:19+01:00 Clock out (case1) succeeded for bindId=8
+2025-12-17T04:35:19+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-17T04:45:09+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":17,"username":"asu","fullname":"Apiza","role":"employee"}
+2025-12-17T04:45:09+01:00 Clock out (case1) succeeded for bindId=6
+2025-12-17T04:45:09+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-17T04:51:25+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T04:51:25+01:00 Clock in succeeded for bindId=8
+2025-12-17T04:51:25+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T04:51:49+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T04:51:49+01:00 Clock in succeeded for bindId=8
+2025-12-17T04:51:49+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T04:52:12+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T04:52:12+01:00 Clock in succeeded for bindId=8
+2025-12-17T04:52:12+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T04:52:21+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T04:52:21+01:00 Clock in succeeded for bindId=8
+2025-12-17T04:52:21+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T04:56:12+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T04:56:12+01:00 Clock in succeeded for bindId=8
+2025-12-17T04:56:12+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T04:56:20+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T04:56:20+01:00 Clock in succeeded for bindId=8
+2025-12-17T04:56:20+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T04:56:24+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T04:56:24+01:00 Clock out (case1) succeeded for bindId=8
+2025-12-17T04:56:24+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
+2025-12-17T04:56:30+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T04:56:30+01:00 Clock in succeeded for bindId=8
+2025-12-17T04:56:30+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T04:58:15+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T04:58:15+01:00 Clock in succeeded for bindId=8
+2025-12-17T04:58:15+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T06:41:49+01:00 REQUEST: action=clock_in POST={"action":"clock_in"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T06:41:49+01:00 Clock in succeeded for bindId=8
+2025-12-17T06:41:49+01:00 Redirecting back to dashboard. session error=null success=Clock in recorded.
+2025-12-17T06:41:52+01:00 REQUEST: action=clock_out POST={"action":"clock_out"} sessionUser={"id":18,"username":"Akmar","fullname":"Akmaral Akmatova","role":"employee"}
+2025-12-17T06:41:52+01:00 Clock out (case1) succeeded for bindId=8
+2025-12-17T06:41:52+01:00 Redirecting back to dashboard. session error=null success=Clock out recorded.
